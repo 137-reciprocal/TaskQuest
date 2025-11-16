@@ -206,6 +206,59 @@ fun ProfileScreen(
                         }
                     }
                 }
+
+                // Navigation buttons section
+                item {
+                    Text(
+                        "Manage",
+                        style = MaterialTheme.typography.titleLarge,
+                        modifier = Modifier.padding(vertical = 8.dp, horizontal = 0.dp)
+                    )
+                }
+
+                item {
+                    OutlinedButton(
+                        onClick = { navController.navigate(com.user.taskquest.ui.navigation.Routes.MANAGE_STATS) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 4.dp)
+                    ) {
+                        Text("Manage Custom Stats")
+                    }
+                }
+
+                item {
+                    OutlinedButton(
+                        onClick = { navController.navigate(com.user.taskquest.ui.navigation.Routes.MANAGE_REWARDS) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 4.dp)
+                    ) {
+                        Text("Manage Rewards")
+                    }
+                }
+
+                item {
+                    OutlinedButton(
+                        onClick = { navController.navigate(com.user.taskquest.ui.navigation.Routes.ACHIEVEMENTS) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 4.dp)
+                    ) {
+                        Text("View Achievements")
+                    }
+                }
+
+                item {
+                    OutlinedButton(
+                        onClick = { navController.navigate(com.user.taskquest.ui.navigation.Routes.WEEKLY_SUMMARY) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 4.dp)
+                    ) {
+                        Text("Weekly Summary")
+                    }
+                }
             }
         }
     }

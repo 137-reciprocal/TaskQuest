@@ -50,13 +50,14 @@ data class Task(
     val isOverdueWarning: Boolean = false,
     val tags: String = "", // Comma-separated tags
     val energyLevel: Int = 0, // 1-5 scale for energy required
-    val estimatedMinutes: Int = 0 // Time estimation
+    val estimatedMinutes: Int = 0, // Time estimation
+    val lootRolled: Boolean = false // Tracks if loot has been rolled for this task
 )
 
 enum class TaskDifficulty {
-    TINY,   // <15 min
+    NONE,   // Trivial/minimal effort
     SMALL,  // 15-30 min
     MEDIUM, // 30-60 min
-    LARGE,  // 1-2 hours (10% loot chance)
-    EPIC    // 2+ hours
+    LARGE,  // 1-2 hours
+    EPIC    // 2+ hours (major undertaking)
 }

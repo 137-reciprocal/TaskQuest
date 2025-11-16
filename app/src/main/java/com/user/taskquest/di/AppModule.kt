@@ -102,4 +102,8 @@ object AppModule {
     @Provides
     @Singleton
     fun provideUserQuestDao(db: TaskQuestDatabase): UserQuestDao = db.userQuestDao()
+
+    @Provides
+    @Singleton
+    fun provideThemeDao(db: TaskQuestDatabase): ThemeDao = db.themeDao()
 }

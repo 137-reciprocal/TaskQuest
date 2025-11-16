@@ -62,7 +62,14 @@ fun PlanScreen(
                     .padding(16.dp)
             ) {
                 items(uiState.projects) { project ->
-                    ProjectItem(project = project, onClick = { /* TODO: Navigate to project detail */ })
+                    ProjectItem(
+                        project = project,
+                        onClick = {
+                            navController.navigate(
+                                com.user.taskquest.ui.navigation.Routes.projectDetailRoute(project.id)
+                            )
+                        }
+                    )
                 }
 
                 if (uiState.projects.isEmpty()) {

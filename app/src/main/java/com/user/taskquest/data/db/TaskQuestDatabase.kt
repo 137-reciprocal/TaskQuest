@@ -17,9 +17,10 @@ import com.user.taskquest.data.models.*
         Achievement::class,
         UserUnlockedAchievement::class,
         Quest::class,
-        UserQuest::class
+        UserQuest::class,
+        Theme::class
     ],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 @TypeConverters(Converters::class)
@@ -35,4 +36,5 @@ abstract class TaskQuestDatabase : RoomDatabase() {
     abstract fun userUnlockedAchievementDao(): UserUnlockedAchievementDao
     abstract fun questDao(): QuestDao
     abstract fun userQuestDao(): UserQuestDao
+    abstract fun themeDao(): ThemeDao
 }
